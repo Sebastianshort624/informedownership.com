@@ -18,6 +18,8 @@
 
   .lockup { text-align: center; margin: 4px auto 22px; line-height: .95; }
   .lockup .lk-main { display: block; font-family: "Arial Black", "Archivo Black", Arial, sans-serif; font-weight: 900; font-size: clamp(30px, 7vw, 46px); letter-spacing: -.5px; color: #0D547A; text-transform: uppercase; }
+
+  .addl-btn { display: block; width: 100%; background: #0D547A; color: #fff; font-family: "Arial Black", "Archivo Black", Arial, sans-serif; font-weight: 900; font-size: 19px; letter-spacing: 1px; border: none; border-bottom: 5px solid #C9A227; border-radius: 8px; padding: 16px; cursor: pointer; margin: 4px 0 20px; }
 </style>
 </head>
 <body>
@@ -26,15 +28,25 @@
   <p class="sub">Videos in English — TV category</p>
   <p class="langlink">Versiones en español: <a href="https://sebastianlinks.com/linx/Esp/tv/">sebastianlinks.com/linx/Esp/tv</a></p>
 
+
+
+
+
+
   <div class="card"><h2>Linx Legal Timeshare Cancellation</h2><p class="dur">6:10</p><video controls preload="none" src="linx-legal-cancelacion.mp4"></video></div>
 
   <div class="card"><h2>Linx Legal Customer Testimonials</h2><p class="dur">3:16</p><video controls preload="none" src="testimonios.mp4"></video></div>
 
   <div class="card"><h2>Kevin Harrington — Linx Legal</h2><p class="dur">1:00</p><video controls preload="none" src="kevin-harrington.mp4"></video></div>
 
+  <button class="addl-btn" id="addlBtn" type="button">ADDITIONAL VIDEOS</button>
+  <div id="addl" hidden>
+
   <div class="card"><h2>Timeshare Cancellation Video</h2><p class="dur">0:15</p><video controls preload="none" src="cancelacion-video.mp4"></video></div>
 
   <div class="card"><h2>Value of a Timeshare</h2><p class="dur">0:29</p><video controls preload="none" src="valor-timeshare.mp4"></video></div>
+  </div>
+  <script>document.getElementById('addlBtn').addEventListener('click',function(){var d=document.getElementById('addl');d.hidden=!d.hidden;});</script>
 
 </div>
 </body>
